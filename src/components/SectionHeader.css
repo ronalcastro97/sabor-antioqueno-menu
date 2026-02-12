@@ -1,0 +1,42 @@
+.section-header {
+  text-align: center;
+  padding: 3rem 1.5rem 2rem;
+}
+
+.section-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 600;
+  color: var(--brown-deep);
+  letter-spacing: 0.04em;
+}
+
+.section-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.section-line span {
+  width: 50px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.section-line .section-diamond {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.section-header p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--brown-medium);
+  margin-top: 0.8rem;
+  font-weight: 300;
+}

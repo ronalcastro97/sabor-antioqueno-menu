@@ -1,0 +1,35 @@
+.dessert-divider {
+  text-align: center;
+  padding: 1rem 0 0.5rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.dessert-divider--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dessert-divider__line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.dessert-divider__line span {
+  width: 50px;
+  height: 1px;
+  background: var(--brown-medium);
+  opacity: 0.3;
+}
+
+.dessert-divider__label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--brown-medium);
+  opacity: 0.6;
+}

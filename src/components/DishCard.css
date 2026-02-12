@@ -1,0 +1,172 @@
+/* ─── Dish Card ─── */
+.dish-card {
+  position: relative;
+  margin-bottom: 2.5rem;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fffdf5;
+  box-shadow:
+    0 4px 20px rgba(62, 39, 35, 0.08),
+    0 1px 3px rgba(62, 39, 35, 0.06);
+  transform: translateY(60px);
+  opacity: 0;
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.8s ease,
+    box-shadow 0.4s ease;
+}
+
+.dish-card--visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.dish-card:hover {
+  box-shadow:
+    0 12px 40px rgba(62, 39, 35, 0.12),
+    0 4px 12px rgba(62, 39, 35, 0.08);
+}
+
+/* Number badge */
+.dish-number {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 36px;
+  height: 36px;
+  background: rgba(26, 14, 10, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 179, 0, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  z-index: 5;
+}
+
+/* Featured badge */
+.dish-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: linear-gradient(135deg, var(--gold), var(--orange-light));
+  color: var(--brown-deep);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.9rem;
+  border-radius: 20px;
+  z-index: 5;
+}
+
+/* Image */
+.dish-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+}
+
+.dish-image-wrapper::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to top, #fffdf5, transparent);
+  z-index: 2;
+}
+
+.dish-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dish-card:hover .dish-image {
+  transform: scale(1.04);
+}
+
+/* Featured card */
+.dish-card--featured .dish-image-wrapper {
+  height: 300px;
+}
+
+.dish-card--featured .dish-name {
+  font-size: 1.6rem;
+}
+
+/* Body */
+.dish-body {
+  padding: 1.2rem 1.5rem 1.5rem;
+}
+
+.dish-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.dish-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--brown-deep);
+  line-height: 1.2;
+}
+
+.dish-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--orange-deep);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dish-divider {
+  width: 35px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--orange-light));
+  border-radius: 1px;
+  margin-bottom: 0.7rem;
+}
+
+.dish-description {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--brown-warm);
+  font-weight: 400;
+}
+
+/* ─── Desktop ─── */
+@media (min-width: 768px) {
+  .dish-image-wrapper {
+    height: 320px;
+  }
+
+  .dish-card--featured .dish-image-wrapper {
+    height: 380px;
+  }
+
+  .dish-body {
+    padding: 1.5rem 2rem 2rem;
+  }
+
+  .dish-card {
+    border-radius: 20px;
+    margin-bottom: 3rem;
+  }
+}

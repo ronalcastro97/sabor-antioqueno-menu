@@ -1,0 +1,73 @@
+.footer {
+  text-align: center;
+  padding: 2.5rem 1.5rem 3rem;
+  background: linear-gradient(to bottom, var(--cream), var(--cream-dark));
+}
+
+.footer-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-ornament span {
+  width: 30px;
+  height: 1px;
+  background: var(--brown-medium);
+  opacity: 0.3;
+}
+
+.footer-ornament .fo-diamond {
+  width: 5px;
+  height: 5px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+/* QR section */
+.footer-qr {
+  margin-bottom: 1.5rem;
+}
+
+.footer-qr__wrapper {
+  display: inline-block;
+  background: white;
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(62, 39, 35, 0.06);
+  margin-bottom: 1rem;
+}
+
+.footer-qr__wrapper svg {
+  display: block;
+  border-radius: 4px;
+}
+
+.footer-qr__text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  color: var(--brown-rich);
+  font-weight: 400;
+  margin-bottom: 0.2rem;
+}
+
+.footer-qr__subtext {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  color: var(--brown-medium);
+  font-weight: 300;
+  font-style: italic;
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brown-medium);
+  margin-top: 1rem;
+  opacity: 0.5;
+}
